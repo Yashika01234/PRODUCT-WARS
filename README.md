@@ -1,4 +1,4 @@
-# PRODUCT WARS 2026
+# PRODUCT WARS 2026( product breakdown)
 Premium smartphone intelligence, India. Research cutoff and access date: 2026-12-25.
 iPhone 18 Pro Max · Galaxy S26 Ultra · Pixel 11 Pro XL · vivo X300 Ultra
 

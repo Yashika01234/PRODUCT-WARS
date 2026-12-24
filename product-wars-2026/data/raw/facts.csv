@@ -1,0 +1,26 @@
+product_id,attribute,value,unit,status,source_id,note
+iphone,base_storage,256,GB,official,S01,
+iphone,list_price_base,179900,INR,official,S01,
+iphone,chipset,Apple A20 Pro,,secondary,S02,
+iphone,display_size,6.9,in,official,S01,
+iphone,weight,249,g,secondary,S02,
+iphone,battery,5567,mAh,secondary,S02,Third-party figure; varies by SIM variant
+galaxy,base_storage,256,GB,secondary,S03,
+galaxy,launch_price_base,139999,INR,secondary,S03,
+galaxy,list_price_base,154999,INR,conflicting,S04,Hike reports also give 145999 (S05) and 159999
+galaxy,chipset,Snapdragon 8 Elite Gen 5,,secondary,S03,
+galaxy,list_price_512,174999,INR,conflicting,S04,
+pixel,base_storage,256,GB,secondary,S06,
+pixel,launch_price_base,134999,INR,secondary,S06,
+pixel,list_price_512,149999,INR,secondary,S06,16 GB RAM variant
+pixel,street_price_base,124700,INR,secondary,S12,Retail snapshot
+pixel,chipset,Google Tensor G6,,secondary,S06,
+pixel,display_size,6.8,in,secondary,S06,
+pixel,weight,226,g,secondary,S06,
+pixel,battery,5115,mAh,secondary,S07,
+vivo,base_storage,512,GB,secondary,S09,Only India variant
+vivo,launch_price_base,159999,INR,secondary,S09,
+vivo,chipset,Snapdragon 8 Elite Gen 5,,secondary,S10,
+vivo,display_size,6.82,in,secondary,S10,
+vivo,battery,6600,mAh,official,S08,Some pre-launch pages say 7000
+vivo,rear_cameras,200+200+50,MP,secondary,S10,

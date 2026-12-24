@@ -1,0 +1,13 @@
+phone,aspect,polarity,finding,source_id
+iPhone 18 Pro Max,battery,positive,Lasts longer than predecessor,S14
+iPhone 18 Pro Max,design,negative,Heavy and bulky,S15
+iPhone 18 Pro Max,software,negative,Software needs improvement,S15
+Galaxy S26 Ultra,software,positive,Long software support,S19
+Galaxy S26 Ultra,battery,negative,No capacity upgrade,S19
+Galaxy S26 Ultra,camera,negative,Needs some tuning,S19
+Galaxy S26 Ultra,performance,negative,Heat and throttling,S19
+Pixel 11 Pro XL,ai,negative,Agentic AI vision not yet delivered,S21
+Pixel 11 Pro XL,performance,negative,Well behind Snapdragon on raw performance,S20
+vivo X300 Ultra,camera,positive,Among the best camera phones of 2026,S22
+vivo X300 Ultra,camera,negative,Colour reproduction weaknesses,S22
+vivo X300 Ultra,performance,negative,Warms under sustained load,S23

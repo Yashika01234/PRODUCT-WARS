@@ -1,4 +1,4 @@
-# ⚔️ PRODUCT WARS 2026
+# PRODUCT WARS 2026
 ### Understanding Products. Decoding Strategy. Exploring Competition.
 
 Four brands. Four flagship products. One competitive battleground.
